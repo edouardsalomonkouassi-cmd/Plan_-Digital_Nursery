@@ -1,0 +1,221 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    margin: 0px;
+}
+header{
+    border-bottom: 1rem solid #8F3821;
+    min-width: 100%;
+    
+    
+ 
+}
+header nav{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    align-items: center;
+    border-color: black;
+    
+    justify-content: center;
+    font-size: 24px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+header nav img{
+    width: 173px;
+    height:61px;
+}
+
+
+
+main{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+main .site{
+    display: flex;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: black;
+    color: white;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 150px;
+    padding-right: 150px;
+    align-content : center;
+}
+
+.presentation img{
+    width: 273px;
+    height: 253px;
+}
+
+.presentation button{
+    width: 290px;
+    height: 45px;
+    border-radius: 18px;
+    background-color: white;
+    font-size: 21px;
+    font-weight: bold;
+}
+main .presentation{
+    background-image: url(Images/back_semis.jpg);
+    background-size: cover;
+    backdrop-filter: blur(20px);
+    padding-bottom: 200px;
+    padding-top: 200px;
+    padding-right: 50px;
+    padding-left: 50px;
+    color: white;
+    text-align: center;
+    border-bottom-right-radius: 42px;
+    border-bottom-left-radius:42px ;
+}
+
+
+.site .titre h2{
+    text-align: center;
+}
+
+.actiona{
+    
+    font-size: 30px;
+    justify-self: center;
+    align-content: center;
+    text-align: center;
+    gap: 1em;
+    background-color: #1B4332;
+    color: white;
+    width: 975px;
+    height : 75px;
+    border-radius : 1rem 
+}
+
+.actionb p{
+    align-content: center;
+    max-width:483px;
+    max-height: 557px;
+    background-color: #E4ECB2;
+    margin: 0px;
+    text-align: center;   
+}
+
+.actionb{
+    display: grid;
+    display: flex;
+    justify-items: center;
+    grid-template-columns: 1fr 1fr;
+    font-size: 27px;
+    gap: 1em;
+    margin-bottom: 50px;  
+}
+.actionb img{
+    width: 442px;
+    height: 527px;
+    align-self: center;
+    
+    
+}
+.actionb p button{
+    width : 274px;
+    height: 50px;
+    background-color: #8F3821;
+    border-radius: 18px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+footer{
+    min-width: 100%;
+}
+.foot1{
+    display:grid;
+    grid-template-columns: 3fr 1fr;
+   
+    background-size: cover;
+    background-color: #8F3821;  
+    align-items: center;
+}
+.foot1 p{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 33px;
+    color: white;
+    margin-top: 25px;
+    padding-right: 35px;
+}
+.foot1 img{
+    display: flex;
+    padding-left: 100px;
+    
+    padding-bottom: 10px;
+}
+
+.foot2{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 25px;
+}
+
+.main_page_a{
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #1B4332;
+    width: 1031px;
+    max-height: 1312px;
+    padding: 20px;
+}
+
+.main_page_a table{
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    text-decoration: solid;
+}
+
+.main_page_a p{
+font-size: 25px;
+    color: white;
+    
+}
+.video{
+    width: 811px;
+    height: 539px;
+}
+
+.appel{
+   font-size: 25px;
+    color: rgb(171, 122, 122);
+    text-align: center;
+    
+}
+.nav_page_a{
+    display: grid;
+    grid-template-rows: auto;
+    
+}
+.nav_page_a img{
+    width: 1026px;
+    height: 171px;
+    object-fit: cover;
+}
+
+.bouttonMenu{
+    display: flex;
+    align-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+ .bouttonMenu button{
+    width : 109px;
+    height: 42px;
+ }
