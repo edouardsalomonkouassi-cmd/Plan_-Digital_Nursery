@@ -6,29 +6,29 @@ body{
     align-items: center;
     max-width: 100%;
     margin: 0px;
+    gap:0px;
 }
 header{
+    display: flex;
+    justify-content: center;
     border-bottom: 1rem solid #8F3821;
-    min-width: 100%;
-    
-    
- 
+    width: 100%; 
 }
-header nav{
+header .navigation{
     display: flex;
     flex-direction: row;
-    gap: 100px;
+    gap: 160px;
     align-items: center;
     border-color: black;
-    
+    max-width: 1031px;
     justify-content: center;
     font-size: 24px;
     padding-left: 0px;
     padding-right: 0px;
 }
-header nav img{
+.navigation img{
     width: 173px;
-    height:61px;
+    height:78px;
 }
 
 
@@ -39,6 +39,13 @@ main{
     flex-wrap: wrap;
     gap: 25px;
 }
+
+#section_b{
+    display: flex;
+    width: 100%;
+    background-color: black;
+    justify-content: center;
+}
 main .site{
     display: flex;
     justify-content: center;
@@ -48,10 +55,13 @@ main .site{
     color: white;
     padding-bottom: 20px;
     padding-top: 20px;
-    padding-left: 150px;
-    padding-right: 150px;
+    background-size: cover;
+    
     align-content : center;
+    gap: 70px;
+    max-width: 1031px;
 }
+
 
 .presentation img{
     width: 273px;
@@ -69,15 +79,15 @@ main .site{
 main .presentation{
     background-image: url(Images/back_semis.jpg);
     background-size: cover;
-    backdrop-filter: blur(20px);
-    padding-bottom: 200px;
-    padding-top: 200px;
-    padding-right: 50px;
-    padding-left: 50px;
+    padding-top: 20px;
+    border : 2rem solid #fff;
+    border-bottom: 1rem solid #fff;
     color: white;
     text-align: center;
-    border-bottom-right-radius: 42px;
-    border-bottom-left-radius:42px ;
+    border-bottom-right-radius: 62px;
+    border-bottom-left-radius:62px ;
+    width: 1031px;
+    height: 469px;
 }
 
 
@@ -86,22 +96,21 @@ main .presentation{
 }
 
 .actiona{
-    
+    display: flex;
     font-size: 30px;
-    justify-self: center;
-    align-content: center;
-    text-align: center;
+    justify-content: center;
+    align-items: center;
     gap: 1em;
     background-color: #1B4332;
     color: white;
-    width: 975px;
+    width: 100%;
     height : 75px;
     border-radius : 1rem 
 }
 
 .actionb p{
     align-content: center;
-    max-width:483px;
+    max-width:505px;
     max-height: 557px;
     background-color: #E4ECB2;
     margin: 0px;
@@ -115,10 +124,11 @@ main .presentation{
     grid-template-columns: 1fr 1fr;
     font-size: 27px;
     gap: 1em;
-    margin-bottom: 50px;  
+    margin-bottom: 50px; 
+    justify-content: space-between; 
 }
 .actionb img{
-    width: 442px;
+    width: 505px;
     height: 527px;
     align-self: center;
     
@@ -164,7 +174,7 @@ footer{
     text-align: center;
     background-color: black;
     color: white;
-    padding: 25px;
+    padding: 15px;
 }
 
 .main_page_a{
