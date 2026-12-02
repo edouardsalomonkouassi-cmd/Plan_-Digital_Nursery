@@ -1,89 +1,92 @@
 <!DOCTYPE html>
 <html lang="fr">
- <head>
-   <meta charset="utf-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="stylesheet" href="style.css">
-   <title>Plan viewport</title>
- </head>
 
-  <!-- le titre de ma premiere page-->
-  
-  <body>
-    <header> 
-      <nav class="navigation">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Plan viewport</title>
+</head>
+
+<!-- le titre de ma premiere page-->
+
+<body>
+  <header>
+    <nav class="navigation">
       <img src="Images/logo_header.jpg" alt="" width="75" length="55">
       <div>Acceuil</div>
       <div>Menu</div>
       <div>Contact</div>
-      </nav>
-    </header>
-    
-    <main>
-        
-        <nav class="nav_page_a">
-        <img src="Images/back_sola.jpg" alt="">
-         <div class="bouttonMenu">
-          <button>Etape 1 </button>
-          <button>Etape 2 </button>
-          <button>Etape 3 </button>
-          <button>Etape 4 </button>
-          <button>Entretien </button>
-         </div> 
-        </nav>
+    </nav>
+  </header>
 
-        <div class="main_page_a">
-          <table>
-            <caption>Etape 1 : la preparation du sol pré-semis</caption>
-            <tr>
-              <th>Materiels necessaires</th>
-              <th>Etapes a suivre</th>
-            </tr>
-            <tr>
-              <td>
-                <ul>
-                  <li>Daba</li>
-                  <li>Rateau</li>
-                  <li>Cordeau</li>
-                  <li>Pelle</li>
-                </ul>
-              </td>
-              
-              <td>
-                <ol>
-                  <li>Choix du sol</li>
-                  <li>Preparation du sol</li>
-                  <li>Fertilisation</li>
-                  <li>Formation de planches</li>
-                </ol>
-              </td>
-            </tr>
-          </table>
+  <main>
 
-          <p>Le respect de ces étapes vous permettra d'avoir un sol pret à accueillir vos semences.<div class="appel"><a href="#video">Lire la video pour plus de details</a></div></p>
-          <video controls id="video">
-            <source src="video.webm">
-          </video>
-
-          <p>
-            Conseil : <br>
-            Surélève ta planche d'au moins 15 cm en saison des pluies pour éviter que l'eau ne pourrisse les racines.
-          </p>
-        </div>
-    </main>
-
-     <footer >
-      <div class="foot1">
-        <p> « Connecter le vivant, optimiser la croissance. » </p>
-        <img src="Images/logo_dfs.png" alt="">
+    <nav class="nav_page_a">
+      <img src="Images/back_sola.jpg" alt="">
+      <div class="bouttonMenu">
+        <button id="bouton_a"><a href="page_a.html">Etape 1</a> </button>
+        <button><a href="page_b.html">Etape 2</a> </button>
+        <button><a href="page_c.html">Etape 3</a></button>
+        <button><a href="page_d.html">Etape 4</a></button>
+        <button><a href="entretien.html">Entretien</a></button>
       </div>
-        
-        
-     
-        <div class="foot2"> © 2026 | Conception par KOUASSI SALOMON </div>
-      
-    </footer>
-    
-  </body>
-  
+    </nav>
+
+    <div class="main_page_a">
+      <p>Etape 1 : la preparation du sol pré-semis</p>
+      <table>
+
+        <tr>
+          <th>Materiels necessaires</th>
+          <th>Etapes a suivre</th>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              <li>Daba</li>
+              <li>Rateau</li>
+              <li>Cordeau</li>
+              <li>Pelle</li>
+            </ul>
+          </td>
+
+          <td>
+            <ul>
+              <li>Choix du sol</li>
+              <li>Preparation du sol</li>
+              <li>Fertilisation</li>
+              <li>Formation de planches</li>
+            </ul>
+          </td>
+        </tr>
+      </table>
+
+      <p>Le respect de ces étapes vous permettra d'avoir un sol pret à accueillir vos semences.<a href="#video"
+          class="appel"> Lire la video pour plus de details</a></p>
+      <video controls id="video">
+        <source src="video.webm">
+      </video>
+
+      <p id="conseil">
+        Conseil : <br>
+        Surélève ta planche d'au moins 15 cm en saison des pluies pour éviter que l'eau ne pourrisse les racines.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot1">
+      <p> « Connecter le vivant, optimiser la croissance. » </p>
+      <img src="Images/logo_dfs.png" alt="">
+    </div>
+
+
+
+    <div class="foot2"> © 2026 | Conception par KOUASSI SALOMON </div>
+
+  </footer>
+
+</body>
+
 </html>

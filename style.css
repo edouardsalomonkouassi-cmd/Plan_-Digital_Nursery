@@ -1,3 +1,5 @@
+
+
 body{
     display: flex;
     flex-direction: column;
@@ -130,6 +132,7 @@ main .presentation{
     color: white;
     font-size: 24px;
     font-weight: bold;
+    
 }
 footer{
     min-width: 100%;
@@ -148,7 +151,7 @@ footer{
     font-size: 33px;
     color: white;
     margin-top: 25px;
-    padding-right: 35px;
+    padding-right: 113px;
 }
 .foot1 img{
     display: flex;
@@ -170,25 +173,40 @@ footer{
     justify-content: center;
     flex-wrap: wrap;
     background-color: #1B4332;
-    width: 1031px;
+    width: 983px;
     max-height: 1312px;
     padding: 20px;
+    margin-bottom: 40px;
 }
 
-.main_page_a table{
+* .main_page_a table{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
     font-size: 25px;
     color: white;
-    text-align: center;
-    text-decoration: solid;
+     border: 1rem solid white; 
+     padding: 20px;
+     max-width: 811px;
+}
+.main_page_a table tr{
+    border: 1rem solid white
 }
 
 .main_page_a p{
-font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 25px;
     color: white;
+    text-align: center;
+    max-width: 811px;
     
 }
-.video{
-    width: 811px;
+#video{
+    display: flex;
+    align-self: center;
+    max-width: 811px;
     height: 539px;
 }
 
@@ -213,9 +231,95 @@ font-size: 25px;
     display: flex;
     align-content: center;
     gap: 20px;
-    padding: 20px;
+    padding-top: 20px;
+    
 }
  .bouttonMenu button{
     width : 109px;
     height: 42px;
+ }
+
+#conseil{
+    display: flex;
+    align-self: center;
+    background-color: #E4ECB2;
+    color: rgb(15, 114, 15);
+    border-left : 1rem solid maroon;
+    margin: 20px;
+    max-width: 811px;
+    border-radius: 1rem;
+    padding: 10px;
+
+ }
+
+ #bouton_a{
+    background-color: #8F3821;
+    color: white;
+ }
+
+ /*page b*/
+
+ .main_page_b{
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #E4ECB2 ;
+    width: 983px;
+    max-height: 1312px;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+* .main_page_b table{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 25px;
+     border: 1rem solid; 
+     padding: 20px;
+}
+
+
+.main_page_b p{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 25px;
+    text-align: center;
+    max-width: 811px;
+}
+
+#conseil_b{
+    display: flex;
+    align-self: center;
+    background-color: #1B4332;
+    color: white;
+    border-left : 1rem solid maroon;
+    margin: 20px;
+    max-width: 811px;
+    border-radius: 1rem;
+    padding: 10px;
+
+ }
+ #bouton_b{
+    background-color: #8F3821;
+    color: white;
+ }
+
+/*page c*/
+ #bouton_c{
+    background-color: #8F3821;
+    color: white;
+ }
+
+ /*page d*/
+  #bouton_d{
+    background-color: #8F3821;
+    color: white;
+ }
+ /*page entretien*/
+  #bouton_e{
+    background-color: #8F3821;
+    color: white;
  }
