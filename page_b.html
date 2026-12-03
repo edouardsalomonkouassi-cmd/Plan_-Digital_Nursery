@@ -4,20 +4,35 @@
    <meta charset="utf-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <link rel="stylesheet" href="style.css">
+   <script src="script.js" defer></script>
    <title>Plan viewport</title>
  </head>
 
   <!-- le titre de ma premiere page-->
   
-  <body>
-    <header> 
-      <nav class="navigation">
-      <img src="Images/logo_header.jpg" alt="" width="75" length="55">
-      <div><a href="accueil.html">Acceuil</a></div>
-      <div>Menu</div>
-      <div>Contact</div>
-      </nav>
-    </header>
+ <body class="true">
+  <header id="menuderoulant"> 
+      <ul id="menu">
+        <li><img src="Images/logo_header.jpg" alt="" width="75" length="55"></li>
+        <li><a href="accueil.html">Acceuil</a></li>
+        <li id="menu_1"><a href="#">Menu</a>
+          <ul class="menu_2">
+            <li><a href="page_a.html">Etape 1 : Préparation du sol pré-semis</a></li>
+            <li><a href="page_b.html">Etape 2 : Réalisation du semis</a></li>
+            <li><a href="page_c.html">Etape 3 : RPréparation du sol pré-repiquage</a></li>
+            <li><a href="page_d.html">Etape 4 : Réalisation du repiquage</a></li>
+            <li><a href="entretien.html">Entretien de la culture</a></li>
+          </ul>
+        </li>
+        <li id="contact"><a href="#">Contact</a>
+          <ul class="menu_3">
+            <li><a href="mailto: example@gmail.com"></a>Email</li>
+            <li><a href="tel: 0710525141"></a>Telephone</li>
+          </ul>
+        </li>
+        <button id="b_contraste">mode clair/sombre</button>
+      </ul>
+  </header>
     
     <main>
         

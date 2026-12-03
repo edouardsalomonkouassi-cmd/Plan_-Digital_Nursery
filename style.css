@@ -7,6 +7,18 @@ body{
     max-width: 100%;
     margin: 0px;
     gap:0px;
+    
+}
+.false{
+    background-color: black;
+}
+.true{
+    background-color: white;
+}
+#b_contraste:hover{
+    transform: scale(1.15);
+    background-color: #E4ECB2 ;
+    color: black;
 }
 header{
     display: flex;
@@ -26,6 +38,60 @@ header .navigation{
     padding-left: 0px;
     padding-right: 0px;
 }
+
+#menuderoulant{
+    position:sticky;
+    top: 0;
+    background-color: white;
+}
+
+#menuderoulant #menu {
+    display: flex;
+    list-style: none;
+    
+}
+
+.menu_2{
+    list-style: none;
+    display: none;
+    background-color: beige;
+    position: absolute;
+    
+}
+.menu_3{
+    list-style: none;
+    display: none;
+    background-color: beige;
+    position: absolute;
+    
+}
+#menu_1 .menu_2 li:hover{
+    background-color: gray;
+
+}
+
+#contact .menu_3 li:hover{
+    background-color: gray;
+    transform: scale(1.15);
+}
+#contact:hover .menu_3{
+    display: block;
+    padding : 10px;
+    padding-top: 0px;
+    border-radius: 15px;
+    
+}
+#menu_1:hover .menu_2{
+    display: block;
+    padding-left: 0px;
+    border-radius: 15px;
+}
+#menuderoulant li a {
+    text-decoration: none;
+    color:black;
+    display: block;
+    padding: 15px 25px;
+} 
 .navigation img{
     width: 173px;
     height:78px;
@@ -35,9 +101,11 @@ header .navigation{
 
 main{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     flex-wrap: wrap;
     gap: 25px;
+   
 }
 
 #section_b{
@@ -259,9 +327,13 @@ footer{
     max-width: 811px;
     border-radius: 1rem;
     padding: 10px;
+    
 
  }
 
+ #bouton_a:hover{
+ transform: scale(1.15);
+ }
  #bouton_a{
     background-color: #8F3821;
     color: white;
@@ -299,7 +371,11 @@ footer{
     text-align: center;
     max-width: 811px;
 }
+.bouttonMenu button *{
+    text-decoration: none;
+    
 
+}
 #conseil_b{
     display: flex;
     align-self: center;
@@ -316,7 +392,21 @@ footer{
     background-color: #8F3821;
     color: white;
  }
-
+#bouton_a a{
+    color: white;
+}
+#bouton_b a{
+    color: white;
+}
+#bouton_c a{
+    color: white;
+}
+#bouton_d a{
+    color: white;
+}
+#bouton_e a{
+    color: white;
+}
 /*page c*/
  #bouton_c{
     background-color: #8F3821;
@@ -333,3 +423,6 @@ footer{
     background-color: #8F3821;
     color: white;
  }
+.bouttonMenu *:hover{
+    transform: scale(1.15);
+}
