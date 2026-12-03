@@ -4,16 +4,29 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 100%;
+    width: 100%;
     margin: 0px;
     gap:0px;
+    
     
 }
 .false{
     background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0px;
+    gap:0px;
 }
 .true{
     background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    margin: 0px;
+    gap:0px;
 }
 #b_contraste:hover{
     transform: scale(1.15);
@@ -105,6 +118,7 @@ main{
     justify-content: center;
     flex-wrap: wrap;
     gap: 25px;
+    max-width: 100%;
    
 }
 
@@ -113,6 +127,9 @@ main{
     width: 100%;
     background-color: black;
     justify-content: center;
+    left: 0;
+    right: 0;
+    
 }
 main .site{
     display: flex;
@@ -130,12 +147,24 @@ main .site{
     max-width: 1031px;
 }
 
+.true main{
+    width: 100%;
+}
+.presentation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
 
+}
 .presentation img{
     width: 273px;
     height: 253px;
+    
 }
-
+.true img{
+    
+}
 .presentation button{
     width: 290px;
     height: 45px;
@@ -156,8 +185,28 @@ main .presentation{
     border-bottom-left-radius:62px ;
     width: 1031px;
     height: 469px;
+    
 }
-
+#main_a{
+    display:flex;
+    align-items: center;
+}
+#main_b{
+    display:flex;
+    align-items: center;
+}
+#main_c{
+    display:flex;
+    align-items: center;
+}
+#main_d{
+    display:flex;
+    align-items: center;
+}
+#main_entretien{
+    display:flex;
+    align-items: center;
+}
 
 .site .titre h2{
     text-align: center;
@@ -184,16 +233,23 @@ main .presentation{
     margin: 0px;
     text-align: center;   
 }
-
+.action{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    max-width: 1031px;
+}
 .actionb{
     display: grid;
     display: flex;
     justify-items: center;
+    justify-content: center;
     grid-template-columns: 1fr 1fr;
     font-size: 27px;
     gap: 1em;
     margin-bottom: 50px; 
     justify-content: space-between; 
+    
 }
 .actionb img{
     width: 505px;
@@ -327,9 +383,11 @@ footer{
     max-width: 811px;
     border-radius: 1rem;
     padding: 10px;
-    
-
  }
+
+#conseil_b:hover{
+ 
+}
 
  #bouton_a:hover{
  transform: scale(1.15);

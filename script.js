@@ -5,5 +5,5 @@ boutonChange.addEventListener("click", function (){
     const estMasquee=body.classList.toggle("true");
     console.log(estMasquee);
     body.setAttribute("class", String(estMasquee));
-    
+
 })
