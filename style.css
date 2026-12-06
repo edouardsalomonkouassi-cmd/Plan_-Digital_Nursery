@@ -200,7 +200,6 @@ main .presentation{
     border-bottom-left-radius:62px ;
     width: 1031px;
     height: 469px;
-    
 }
 #main_a{
     display:flex;
@@ -330,15 +329,12 @@ main .presentation{
     gap: 1em;
     margin-bottom: 50px; 
     justify-content: space-between;
-    flex-wrap: nowrap; 
-    
+    flex-wrap: nowrap;
 }
 .actionb img{
     width: 505px;
     height: 527px;
     align-self: center;
-    
-    
 }
 .actionb p button{
     width : 274px;
@@ -550,7 +546,6 @@ main{
 }
 main .site{
     display: flex;
-    
     justify-content: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -564,7 +559,6 @@ main .site{
     max-width: 100%;
     flex-wrap: nowrap;
 }
-
 .true main{
     width: 100%;
 }
