@@ -514,7 +514,7 @@ footer{
     
 main{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
@@ -534,8 +534,14 @@ main{
     flex-wrap: wrap;
     
 }
+.site #img1{
+    display: flex;
+    max-width: 150px;
+    height: 100px;
+}
 main .site{
     display: flex;
+    
     justify-content: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -562,10 +568,11 @@ main .site{
     flex-wrap: nowrap;
     flex-shrink: 1;
 
+
 }
 
 .presentation button{
-    width: 180px;
+    width: 125px;
     height: 31px;
     border-radius: 18px;
     background-color: white;
@@ -584,36 +591,49 @@ main .presentation{
     text-align: center;
     border-bottom-right-radius: 62px;
     border-bottom-left-radius:62px ;
-    max-width: 500px;
-    height: 350px;
+    max-width: 400px;
+    height: 300px;
     align-self: baseline;
-    font-size: 15px;
+    font-size: 12px;
     
 }
 #main_a{
     display:flex;
+    flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 350px;
 }
+
+
 #main_b{
     display:flex;
+    flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 350px;
+    
 }
 #main_c{
     display:flex;
+    flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 350px;
 }
 #main_d{
     display:flex;
+    flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 350px;
 }
 #main_entretien{
     display:flex;
+    flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
+    max-width: 350px;
 }
 
 .site .titre h2{
@@ -629,9 +649,10 @@ main .presentation{
     background-color: #1B4332;
     color: white;
     width: 100%;
-    height : 50px;
+    height : 30px;
     border-radius : 1rem;
     flex-wrap: nowrap;
+    font-size: 12px;
 }
 
 .actionb p{
@@ -655,7 +676,7 @@ main .presentation{
     justify-items: center;
     justify-content: center;
     grid-template-columns: 1fr 1fr;
-    font-size: 15px;
+    font-size: 12px;
     gap: 1em;
     margin-bottom: 50px; 
     justify-content: space-between;
@@ -663,7 +684,7 @@ main .presentation{
     
 }
 .actionb img{
-    width: 250px;
+    width: 170px;
     height: 250px;
     align-self: center;
     
@@ -678,12 +699,12 @@ main .presentation{
 
 }
 .actionb p button{
-    width : 125px;
-    height: 50px;
+    width : 100px;
+    height: 25px;
     background-color: #8F3821;
     border-radius: 18px;
     
-    font-size: 15px;
+    font-size: 10px;
     font-weight: bold;
     
     
@@ -706,7 +727,7 @@ footer{
 .foot1 p{
     display: flex;
     justify-content: flex-end;
-    font-size: 15px;
+    font-size: 12px;
     color: white;
     margin-top: 25px;
     padding: 0;
@@ -714,7 +735,7 @@ footer{
     padding-right: 20px;
 }
 .foot1 img{
-    width: 150px;
+    width: 100px;
     display: flex;
     padding: 0;
     padding-top: 10px;
@@ -736,7 +757,7 @@ footer{
     justify-content: center;
     flex-wrap: wrap;
     background-color: #1B4332;
-    width: 983px;
+    width: 350px;
     max-height: 1312px;
     padding: 20px;
     margin-bottom: 40px;
@@ -747,9 +768,9 @@ footer{
     display: flex;
     flex-direction: column;
     align-self: center;
-    font-size: 25px;
+    font-size: 12px;
     color: white;
-     border: 1rem solid white; 
+     border: 0.5rem solid white; 
      padding: 20px;
      max-width: 811px;
      flex-wrap: nowrap;
@@ -762,7 +783,7 @@ footer{
     display: flex;
     flex-direction: column;
     align-self: center;
-    font-size: 25px;
+    font-size: 12px;
     color: white;
     text-align: center;
     max-width: 811px;
@@ -771,13 +792,13 @@ footer{
 #video{
     display: flex;
     align-self: center;
-    max-width: 811px;
-    height: 539px;
+    max-width: 300px;
+    height: 200px;
     flex-wrap: nowrap;
 }
 
 .appel{
-   font-size: 25px;
+   font-size: 12px;
     color: rgb(171, 122, 122);
     text-align: center;
     
@@ -788,7 +809,7 @@ footer{
     
 }
 .nav_page_a img{
-    width: 1026px;
+    width: 300px;
     height: 171px;
     object-fit: cover;
 }
@@ -796,14 +817,15 @@ footer{
 .bouttonMenu{
     display: flex;
     align-content: center;
-    gap: 20px;
+    gap: 5px;
     padding-top: 20px;
     flex-wrap: nowrap;
     
 }
  .bouttonMenu button{
-    width : 109px;
-    height: 42px;
+    width : 50px;
+    height: 30px;
+    font-size: 10px;
  }
 
 #conseil{
@@ -839,18 +861,19 @@ footer{
     justify-content: center;
     flex-wrap: wrap;
     background-color: #E4ECB2 ;
-    width: 983px;
+    max-width: 300px;
     max-height: 1312px;
     padding: 20px;
     margin-bottom: 40px;
+    font-size: 12px;
 }
 
 * .main_page_b table{
     display: flex;
     flex-direction: column;
     align-self: center;
-    font-size: 25px;
-     border: 1rem solid; 
+    font-size: 12px;
+     border: 0.5rem solid; 
      padding: 20px;
 }
 
@@ -859,7 +882,7 @@ footer{
     display: flex;
     flex-direction: column;
     align-self: center;
-    font-size: 25px;
+    font-size: 12px;
     text-align: center;
     max-width: 811px;
     flex-wrap: nowrap;
@@ -880,6 +903,68 @@ footer{
     border-radius: 1rem;
     padding: 10px;
     flex-wrap: nowrap;
+    font-size: 12px;
 
 }
+#menuderoulant{
+    position:sticky;
+    top: 0;
+    background-color: white;
+    
+
+}
+
+#menuderoulant #menu {
+    display: flex;
+    list-style: none;
+    
+    flex-wrap: nowrap;
+    font-size: 12px;
+}
+#b_contraste{
+    max-width: 50px;
+    max-height: 25px;
+    font-size: 10px;
+}
+
+.menu_2{
+    list-style: none;
+    display: none;
+    background-color: beige;
+    position: absolute;
+    font-size: 12px;
+}
+.menu_3{
+    list-style: none;
+    display: none;
+    background-color: beige;
+    position: absolute;
+    font-size: 12px;
+}
+#menu_1 .menu_2 li:hover{
+    background-color: gray;
+
+}
+
+#contact .menu_3 li:hover{
+    background-color: gray;
+    transform: scale(1.15);
+}
+#contact:hover .menu_3{
+    display: block;
+    padding : 10px;
+    padding-top: 0px;
+    border-radius: 15px;
+}
+#menu_1:hover .menu_2{
+    display: block;
+    padding-left: 0px;
+    border-radius: 15px;
+}
+#menuderoulant li a {
+    text-decoration: none;
+    color:black;
+    display: block;
+    padding: 15px 25px;
+} 
 }
