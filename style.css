@@ -9,6 +9,8 @@ body{
     gap:0px;
     flex-wrap: wrap;  
 }
+
+/*Attribut qui sert a faire le mode sombre*/
 .false{
     background-color: black;
     display: flex;
@@ -19,6 +21,10 @@ body{
     gap:0px;
     flex-wrap: wrap;
 }
+.true a{
+    text-decoration: none;
+    color: black;
+}
 .true{
     background-color: white;
     display: flex;
@@ -28,12 +34,16 @@ body{
     margin: 0px;
     gap:0px;
     flex-wrap: wrap;
+    
+    
 }
 #b_contraste:hover{
     transform: scale(1.15);
     background-color: #E4ECB2 ;
     color: black;
 }
+
+/* Entete de la page*/
 header{
     display: flex;
     justify-content: center;
@@ -55,6 +65,7 @@ header .navigation{
     flex-wrap: wrap;
 }
 
+ /* volet menu déroulant*/
 #menuderoulant{
     position:sticky;
     top: 0;
@@ -104,6 +115,7 @@ header .navigation{
     color:black;
     display: block;
     padding: 15px 25px;
+    text-align: center
 } 
 .navigation img{
     width: 173px;
@@ -111,7 +123,7 @@ header .navigation{
 }
 
 
-
+/*Le corps de la page d'acceuil*/
 main{
     display: flex;
     flex-direction: column;
@@ -195,6 +207,65 @@ main .presentation{
     align-items: center;
     flex-wrap: nowrap;
 }
+.main_page_a{
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #1B4332;
+    width: 983px;
+    max-height: 1312px;
+    padding: 20px;
+    margin-bottom: 40px;
+    flex-wrap: nowrap;
+}
+
+* .main_page_a table{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 25px;
+    color: white;
+     border: 1rem solid white; 
+     padding: 20px;
+     max-width: 811px;
+     flex-wrap: nowrap;
+}
+.main_page_a table tr{
+    border: 1rem solid white
+}
+
+.main_page_a p{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    max-width: 811px;
+    flex-wrap: nowrap;
+}
+#video{
+    display: flex;
+    align-self: center;
+    max-width: 811px;
+    height: 539px;
+    flex-wrap: nowrap;
+}
+
+.appel{
+   font-size: 25px;
+    color: rgb(171, 122, 122);
+    text-align: center;
+    
+}
+.nav_page_a{
+    display: grid;
+    grid-template-rows: auto;
+    
+}
+
+/*Body des autres pages*/
 #main_b{
     display:flex;
     align-items: center;
@@ -279,6 +350,12 @@ main .presentation{
     font-weight: bold;
     
 }
+.actionb p button a{
+    text-decoration: none;
+    color: white;
+}
+
+/*Configuration du footer*/
 footer{
     min-width: 100%;
 }
@@ -313,70 +390,11 @@ footer{
     color: white;
     padding: 15px;
 }
-
-.main_page_a{
-    display : flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-wrap: wrap;
-    background-color: #1B4332;
-    width: 983px;
-    max-height: 1312px;
-    padding: 20px;
-    margin-bottom: 40px;
-    flex-wrap: nowrap;
-}
-
-* .main_page_a table{
-    display: flex;
-    flex-direction: column;
-    align-self: center;
-    font-size: 25px;
-    color: white;
-     border: 1rem solid white; 
-     padding: 20px;
-     max-width: 811px;
-     flex-wrap: nowrap;
-}
-.main_page_a table tr{
-    border: 1rem solid white
-}
-
-.main_page_a p{
-    display: flex;
-    flex-direction: column;
-    align-self: center;
-    font-size: 25px;
-    color: white;
-    text-align: center;
-    max-width: 811px;
-    flex-wrap: nowrap;
-}
-#video{
-    display: flex;
-    align-self: center;
-    max-width: 811px;
-    height: 539px;
-    flex-wrap: nowrap;
-}
-
-.appel{
-   font-size: 25px;
-    color: rgb(171, 122, 122);
-    text-align: center;
-    
-}
-.nav_page_a{
-    display: grid;
-    grid-template-rows: auto;
-    
-}
 .nav_page_a img{
     width: 1026px;
     height: 171px;
     object-fit: cover;
 }
-
 .bouttonMenu{
     display: flex;
     align-content: center;
@@ -388,8 +406,7 @@ footer{
  .bouttonMenu button{
     width : 109px;
     height: 42px;
- }
-
+}
 #conseil{
     display: flex;
     align-self: center;
@@ -402,11 +419,6 @@ footer{
     padding: 10px;
     flex-wrap: nowrap;
  }
-
-#conseil_b:hover{
- 
-}
-
  #bouton_a:hover{
  transform: scale(1.15);
  }
@@ -428,7 +440,6 @@ footer{
     padding: 20px;
     margin-bottom: 40px;
 }
-
 * .main_page_b table{
     display: flex;
     flex-direction: column;
@@ -437,8 +448,6 @@ footer{
      border: 1rem solid; 
      padding: 20px;
 }
-
-
 .main_page_b p{
     display: flex;
     flex-direction: column;
@@ -450,8 +459,6 @@ footer{
 }
 .bouttonMenu button *{
     text-decoration: none;
-    
-
 }
 #conseil_b{
     display: flex;
@@ -464,9 +471,8 @@ footer{
     border-radius: 1rem;
     padding: 10px;
     flex-wrap: nowrap;
-
  }
- #bouton_b{
+#bouton_b{
     background-color: #8F3821;
     color: white;
  }
@@ -485,6 +491,8 @@ footer{
 #bouton_e a{
     color: white;
 }
+
+
 /*page c*/
  #bouton_c{
     background-color: #8F3821;
@@ -496,22 +504,26 @@ footer{
     background-color: #8F3821;
     color: white;
  }
+
+
  /*page entretien*/
   #bouton_e{
     background-color: #8F3821;
     color: white;
  }
+
+
 .bouttonMenu *:hover{
     transform: scale(1.15);
 }
 
-@media (max-width: 600px){
-    .presentation img{
-        width: 120px;
-        height: 120px;
+/* RESPONSIVE POUR TELEPHONE */
 
-    }
-    
+@media (max-width: 600px){
+.presentation img{
+    width: 120px;
+    height: 120px;
+}   
 main{
     display: flex;
     flex-direction: row;
@@ -520,10 +532,8 @@ main{
     gap: 15px;
     min-width: 100px;
     flex-wrap: wrap;
-    flex-shrink: 1;
-   
+    flex-shrink: 1; 
 }
-
 #section_b{
     display: flex;
     min-width: 100px;
@@ -532,7 +542,6 @@ main{
     left: 0;
     right: 0;
     flex-wrap: wrap;
-    
 }
 .site #img1{
     display: flex;
@@ -554,7 +563,6 @@ main .site{
     gap: 10px;
     max-width: 100%;
     flex-wrap: nowrap;
-    ;
 }
 
 .true main{
@@ -567,10 +575,7 @@ main .site{
     align-self: center;
     flex-wrap: nowrap;
     flex-shrink: 1;
-
-
 }
-
 .presentation button{
     width: 125px;
     height: 31px;
@@ -595,7 +600,6 @@ main .presentation{
     height: 300px;
     align-self: baseline;
     font-size: 12px;
-    
 }
 #main_a{
     display:flex;
@@ -604,15 +608,12 @@ main .presentation{
     flex-wrap: nowrap;
     max-width: 350px;
 }
-
-
 #main_b{
     display:flex;
     flex-direction: column;
     align-items: center;
     flex-wrap: nowrap;
     max-width: 350px;
-    
 }
 #main_c{
     display:flex;
@@ -635,11 +636,9 @@ main .presentation{
     flex-wrap: nowrap;
     max-width: 350px;
 }
-
 .site .titre h2{
     text-align: center;
 }
-
 .actiona{
     display: flex;
     font-size: 20px;
@@ -654,7 +653,6 @@ main .presentation{
     flex-wrap: nowrap;
     font-size: 12px;
 }
-
 .actionb p{
     align-content: center;
     max-width:505px;
@@ -687,70 +685,24 @@ main .presentation{
     width: 170px;
     height: 250px;
     align-self: center;
-    
-    
 }
 .actionb p{
     width: 250px;
     height: 250px;
     align-self: center;
-    
-
-
 }
 .actionb p button{
     width : 100px;
     height: 25px;
     background-color: #8F3821;
     border-radius: 18px;
-    
     font-size: 10px;
     font-weight: bold;
-    
-    
 }
 .actionb p button a{
     text-decoration: none;
     color: white;
 }
-footer{
-    min-width: 100%;
-}
-.foot1{
-    display:grid;
-    grid-template-columns: 3fr 1fr;
-   
-    background-size: cover;
-    background-color: #8F3821;  
-    align-items: center;
-}
-.foot1 p{
-    display: flex;
-    justify-content: flex-end;
-    font-size: 12px;
-    color: white;
-    margin-top: 25px;
-    padding: 0;
-    flex-wrap: nowrap;
-    padding-right: 20px;
-}
-.foot1 img{
-    width: 100px;
-    display: flex;
-    padding: 0;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    flex-wrap: nowrap;
-}
-
-.foot2{
-    text-align: center;
-    background-color: black;
-    color: white;
-    padding: 15px;
-    font-size: 12px;
-}
-
 .main_page_a{
     display : flex;
     flex-direction: column;
@@ -789,6 +741,44 @@ footer{
     max-width: 811px;
     flex-wrap: nowrap;
 }
+footer{
+    min-width: 100%;
+}
+.foot1{
+    display:grid;
+    grid-template-columns: 3fr 1fr;
+    background-size: cover;
+    background-color: #8F3821;  
+    align-items: center;
+}
+.foot1 p{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+    color: white;
+    margin-top: 25px;
+    padding: 0;
+    flex-wrap: nowrap;
+    padding-right: 20px;
+}
+.foot1 img{
+    width: 100px;
+    display: flex;
+    padding: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    flex-wrap: nowrap;
+}
+
+.foot2{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    font-size: 12px;
+}
+
+
 #video{
     display: flex;
     align-self: center;
