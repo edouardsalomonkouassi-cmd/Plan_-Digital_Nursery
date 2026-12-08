@@ -34,8 +34,6 @@ body{
     margin: 0px;
     gap:0px;
     flex-wrap: wrap;
-    
-    
 }
 #b_contraste:hover{
     transform: scale(1.15);
